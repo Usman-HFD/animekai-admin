@@ -1,0 +1,243 @@
+.comments-page { display: flex; flex-direction: column; gap: 14px; }
+
+/* Tabs */
+.comment-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.comment-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.comment-tab:hover { background: var(--bg-hover); color: var(--text-primary); }
+.comment-tab.active { background: var(--green); color: #fff; border-color: var(--green); }
+
+.tab-count { font-size: 11px; opacity: 0.8; }
+
+/* Search */
+.search-box-full { position: relative; max-width: 400px; }
+
+.search-ico {
+  position: absolute;
+  left: 10px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.filter-search {
+  width: 100%;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 7px 12px 7px 32px;
+  color: var(--text-primary);
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.filter-search::placeholder { color: var(--text-muted); }
+.filter-search:focus { border-color: var(--green); }
+
+/* Table card */
+.table-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.comments-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 0;
+}
+
+.table-heading { font-size: 15px; font-weight: 600; }
+
+.total-badge {
+  font-size: 11px;
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.data-table thead tr { border-bottom: 1px solid var(--border); }
+
+.data-table th {
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 10px 14px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td { border-bottom: none; }
+.data-table tbody tr:hover { background: rgba(255,255,255,0.015); }
+.reply-row:hover { background: rgba(22,163,74,0.04) !important; }
+
+.col-actions { width: 110px; }
+.text-muted  { color: var(--text-secondary); }
+.text-sm     { font-size: 12px; }
+
+/* User col */
+.user-col { display: flex; align-items: center; gap: 8px; min-width: 90px; }
+
+.comment-avatar {
+  width: 28px; height: 28px;
+  background: var(--green);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; color: #fff;
+  flex-shrink: 0;
+}
+
+.comment-username { font-size: 12px; font-weight: 500; white-space: nowrap; }
+
+/* Comment text */
+.comment-text-col { max-width: 320px; }
+.comment-text {
+  font-size: 13px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+.reply-count { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+/* Context */
+.context-col { min-width: 140px; }
+.context-anime {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+
+/* Action buttons */
+.action-btns { display: flex; align-items: center; gap: 2px; }
+
+.action-btn {
+  width: 26px; height: 26px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 4px;
+  color: var(--text-secondary);
+  background: none; border: none; cursor: pointer;
+  transition: all 0.15s;
+}
+.action-btn:hover         { background: var(--bg-hover); color: var(--text-primary); }
+.action-btn.warn          { color: var(--yellow-light); }
+.action-btn.warn:hover    { background: var(--yellow-dim); }
+.action-btn.danger        { color: var(--red-light); }
+.action-btn.danger:hover  { background: var(--red-dim); }
+
+/* Reply box */
+.reply-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin: 2px 0 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.reply-to-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.reply-to-label strong { color: var(--text-primary); }
+
+.reply-textarea {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  color: var(--text-primary);
+  font-size: 13px;
+  outline: none;
+  resize: vertical;
+  min-height: 72px;
+  font-family: inherit;
+  width: 100%;
+  transition: border-color 0.15s;
+}
+.reply-textarea::placeholder { color: var(--text-muted); }
+.reply-textarea:focus { border-color: var(--green); }
+
+.reply-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn-ghost-sm {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: transparent; color: var(--text-secondary);
+  padding: 6px 12px; border-radius: var(--radius-sm);
+  font-size: 12px; font-weight: 500;
+  border: 1px solid var(--border); cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-ghost-sm:hover { background: var(--bg-hover); color: var(--text-primary); }
+
+.btn-primary-sm {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--green); color: #fff;
+  padding: 6px 13px; border-radius: var(--radius-sm);
+  font-size: 12px; font-weight: 500;
+  border: none; cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-primary-sm:hover { background: #15803d; }
+
+.empty-row {
+  text-align: center !important;
+  padding: 40px !important;
+  color: var(--text-muted) !important;
+  font-size: 13px !important;
+}
+
+@media (max-width: 900px) {
+  .context-col { display: none; }
+}
+@media (max-width: 680px) {
+  .comment-text { max-width: 160px; }
+}

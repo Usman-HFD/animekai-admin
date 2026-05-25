@@ -1,0 +1,18 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+  letter-spacing: 0.2px;
+}
+
+.badge-green  { background: var(--green-dim);  color: var(--green-light); }
+.badge-red    { background: var(--red-dim);    color: var(--red-light); }
+.badge-yellow { background: var(--yellow-dim); color: var(--yellow-light); }
+.badge-orange { background: rgba(234,88,12,0.12); color: var(--orange-light); }
+.badge-blue   { background: rgba(37,99,235,0.12);  color: var(--blue-light); }
+.badge-gray   { background: rgba(255,255,255,0.06); color: var(--text-secondary); }
